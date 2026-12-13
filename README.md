@@ -4,6 +4,12 @@ Client onboarding and project management for freelancers and small agencies.
 React + Vite + TypeScript + Tailwind (client) · Node + Express + Mongoose (server) · MongoDB Atlas.
 Runs as a demo workspace: no authentication, seeded sample data, no AI calls.
 
+### Live deployment
+
+- **Frontend:** [clientflow](https://clientflow-eta-five.vercel.app/)
+- **Backend API:** [clientflow.onrender.com](https://clientflow-3cad.onrender.com)
+
+
 ## Structure
 ```
 clientflow/
