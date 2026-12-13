@@ -1,0 +1,21 @@
+# API + MCP only (the React frontend is deployed separately on Vercel)
+services:
+  - type: web
+    name: clientflow
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false          # paste your Atlas connection string in the Render dashboard
+      - key: CLIENT_ORIGIN
+        sync: false          # your Vercel URL, e.g. https://clientflow.vercel.app (no trailing slash)
+      - key: MCP_API_TOKEN
+        generateValue: true  # Render generates a random secret; copy it from the dashboard

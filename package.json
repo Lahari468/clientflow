@@ -1,0 +1,16 @@
+{
+  "name": "clientflow",
+  "version": "1.1.0",
+  "private": true,
+  "description": "ClientFlow: React UI + REST API + remote MCP server in one deployable service",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install --include=dev",
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install",
+    "start": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "test:mcp": "npm --prefix server run test:mcp"
+  },
+  "engines": { "node": ">=18.11" }
+}
